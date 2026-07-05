@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Tic-Tac-Toe</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎮 Tic-Tac-Toe</h1>
+
+    <!-- Scoreboard -->
+
+    <div class="scoreboard">
+
+        <div class="score-card">
+            <h3>❌ X Wins</h3>
+            <span id="xScore">0</span>
+        </div>
+
+        <div class="score-card">
+            <h3>🤝 Draws</h3>
+            <span id="drawScore">0</span>
+        </div>
+
+        <div class="score-card">
+            <h3>⭕ O Wins</h3>
+            <span id="oScore">0</span>
+        </div>
+
+    </div>
+
+    <!-- Game Mode -->
+
+    <div class="mode-selection">
+
+        <button id="playerBtn" class="mode active">
+            👥 Two Players
+        </button>
+
+        <button id="computerBtn" class="mode">
+            🤖 VS Computer
+        </button>
+
+    </div>
+    <div class="difficulty" id="difficultyContainer" style="display:none;">
+    <label for="difficulty">Difficulty:</label>
+
+    <select id="difficulty">
+        <option value="easy">🟢 Easy</option>
+        <option value="medium" selected>🟡 Medium</option>
+        <option value="hard">🔴 Hard</option>
+    </select>
+</div>
+
+    <!-- Status -->
+
+    <div id="status">
+        Player X's Turn
+    </div>
+
+    <!-- Board -->
+
+    <div class="board">
+
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <div class="buttons">
+
+        <button id="restartBtn">
+            🔄 Restart Round
+        </button>
+
+        <button id="newGameBtn">
+            🆕 New Game
+        </button>
+
+    </div>
+
+    <!-- Footer -->
+
+    <div class="footer">
+
+        <p>
+            Built with ❤️ by Izzath
+        </p>
+
+    </div>
+
+</div>
+<div class="stars"></div>
+<div class="stars2"></div>
+<div class="stars3"></div>
+<script src="script.js"></script>
+
+</body>
+</html>
